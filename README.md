@@ -15,6 +15,23 @@
 
 ---
 
+<!-- portfolio-project-index -->
+## Engineering at a glance
+
+*Audio security · Deepfake screening · Challenge-response verification*
+
+| Listen | Challenge | Evaluate |
+| :--- | :--- | :--- |
+| Extract passive spectral and temporal signals. [Source](src) | Verify response content with offline transcription. [Source](src) | Compare model scores across documented codec conditions. [Source](scripts) |
+
+**Explore the repository**
+
+[Results summary](docs/RESULTS_SUMMARY.md) · [Dataset setup](docs/DOWNLOAD_DATA.md) · [Evaluation scripts](scripts) · [Tests](tests) · [Demo script](docs/DEMO_SCRIPT.md)
+
+**Verification and scope:** [Architecture diagram](docs/architecture_diagram.png) · [ROC curves](docs/roc_curves.png) · [Clean-channel results](docs/results_clean.md) · [Degraded-channel results](docs/results_degraded.md). Target-device microphone and codec validation remains a separate task.
+
+---
+
 ## ⚡ Core Security Features
 
 - **Continuous Passive Scoring**: Analyzes 1.5s sliding windows of call audio to detect micro-discontinuities in the voice signature.
