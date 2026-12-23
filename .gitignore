@@ -21,3 +21,9 @@ temp_*.webm
 .ipynb_checkpoints/
 .idea/
 .vscode/
+.env
+*.db
+*.sqlite3
+node_modules/
+*.egg-info/
+temp.txt
