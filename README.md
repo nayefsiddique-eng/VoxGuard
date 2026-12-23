@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/obsidian-banner.svg" alt="VOXGUARD — Deepfake voice verification" width="100%"/>
+</p>
+
 # 🎙️ VoxGuard
 
 **Real-Time AI Voice Clone & Deepfake Call Verification System**
